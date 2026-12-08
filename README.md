@@ -1,3 +1,9 @@
+# Archived: EdgeZ Recommendations
+
+The active recommendations catalog has moved to [EdgeZ-catalog/recommendations.json](https://github.com/aHDpeee/EdgeZ-catalog/blob/main/recommendations.json).
+
+This repository retains its original index for historical compatibility. Do not update it.
+
 # EdgeZ Recommendations & Inspiration
 
 Independent software and design references curated for EdgeZ. This is informational content, not the plugin directory, an installer, a security endorsement, or a record of anyone's installed applications.
